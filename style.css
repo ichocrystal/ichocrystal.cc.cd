@@ -1,0 +1,10 @@
+body {
+  background-image: linear-gradient(to right, #312350, #000c22);
+  text-align: center;
+}
+
+h1, h2, h3, h4, h5, p, a {
+  color: #FFFFFF;
+  font-family: Helvetica;
+}
+
